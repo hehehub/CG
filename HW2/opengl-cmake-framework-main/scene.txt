@@ -1,0 +1,15 @@
+# 示例场景文件（空格分隔，# 为注释）
+# 语法：
+# object static  pos x y z  scale sx sy sz  color r g b
+# object dynamic pos x y z  scale sx sy sz  color r g b  motion circle radius R speed S axis ax ay az
+# object dynamic pos x y z  scale sx sy sz  color r g b  motion linear vel vx vy vz
+
+# 两个静态物体
+object static  pos -2 0 0  scale 1 1 1  color 1 0.2 0.2
+object static  pos  2 0 0  scale 1 1 1  color 0.2 0.6 1
+
+# 一个动态物体（绕 Z 轴半径 3 圆周，速度 0.6 转/秒）
+object dynamic pos 0 0 0  scale 0.8 0.8 0.8  color 0.2 1 0.4  motion circle radius 3 speed 0.6 axis 0 0 1
+
+# 你也可以尝试线性运动（取消下一行注释，同时可注释上面的动态物体）
+# object dynamic pos 0 0 0  scale 1 1 1  color 1 1 0  motion linear vel 0.5 0 0
